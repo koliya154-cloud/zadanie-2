@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <input type="text" class="input">
+            <button class="createButton">CREATE</button>
+            <div><textarea name="discription" id="disc"></textarea></div>
+        </header>
+
+        <main class="main">
+            <div class="new">
+                <div id="nameProjectNew">NEW</div>
+                <ol class="project-list"></ol>
+            </div>
+            <div class="progress">
+                <div id="nameProjectProgress">In Progress</div>
+                <ol class="project-progress"></ol>
+            </div>
+            <div class="succes">
+                <div id="nameProjectSuccess">Success</div>
+                <ol class="project-success"></ol>
+            </div>
+        </main>
+    </div>
+
+    <script src="./dist/index.js"></script>
+</body>
+
+</html>

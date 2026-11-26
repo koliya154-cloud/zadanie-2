@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: grey;
+}
+
+.container {
+    max-width: 1210px;
+    margin: 0 auto;
+}
+
+.header {
+    margin-left: 40%;
+    margin-top: 4%;
+    color: white;
+}
+
+.header button {
+    color: white;
+    padding: 2px;
+}
+
+.header input {
+    border: 1px solid white;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+#disc {
+    color: white;
+    padding: 6px;
+    border: 1px solid white;
+    border-radius: 10px;
+    width: 240px;
+    height: 100px;
+    resize: none;
+}
+
+.main {
+    margin-top: 7%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.new {
+    border: 1px solid white;
+    width: 200px;
+    height: 250px;
+    color: white;
+}
+
+#nameProjectNew {
+    color: white;
+    border-bottom: 1px solid white;
+    text-align: center;
+    padding: 3px;
+}
+
+.progress {
+    border: 1px solid white;
+    width: 200px;
+    height: 250px;
+}
+
+#nameProjectProgress {
+    color: white;
+    border-bottom: 1px solid white;
+    text-align: center;
+    padding: 3px;
+}
+
+.succes {
+    border: 1px solid white;
+    width: 200px;
+    height: 250px;
+}
+
+#nameProjectSuccess {
+    color: white;
+    border-bottom: 1px solid white;
+    text-align: center;
+    padding: 3px;
+}
+
+.project-list {
+    padding-left: 30px;
+    margin-left: 0;
+    box-sizing: border-box;
+}
+
+.project-progress {
+    padding-left: 30px;
+    margin-left: 0;
+    box-sizing: border-box;
+}
+
+.project-success {
+    padding-left: 30px;
+    margin-left: 0;
+    box-sizing: border-box;
+}
+
+.progress {
+    color: white;
+}
+.succes {
+    color: white;
+}
